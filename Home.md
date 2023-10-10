@@ -9,11 +9,14 @@
 ### Redux Toolkit
 
 
+### PouchDB + CouchDB
 
-|      |UI   |Application |Domain       |
-|------|-----|------------|-------------|
-|Client|React|React Router|Redux Toolkit|
-|Server|React|React Router|Redux Toolkit|
+
+
+|      |UI   |Application |Domain       |Persistence|
+|------|-----|------------|-------------|-----------|
+|Client|React|React Router|Redux Toolkit|PouchDB    |
+|Server|React|React Router|Redux Toolkit|CouchDB    |
 
 ## Deployment Mode
 
