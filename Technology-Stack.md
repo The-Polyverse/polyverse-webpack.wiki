@@ -2,19 +2,19 @@
 
 State Management is completely Isomorphic in every deployment mode. By carefully synchronising Persistent State between PouchDB and CouchDB instances and configuring Redux to manage strategic State Snapshot caching, Domain Entity caching and Event persistence through PouchDB. Redux then presents its Store as the Source of Truth of Domain State as well as Slices, Selectors and Queries for the application to derive its state from. Application State is managed by React Router through the abstraction of Routes which supply loaders and actions to query for and mutate Domain State and are the sole point of interaction between Redux and the Application layer. The Application State obtained from the loader and the invocation of Application State mutation using actions are forwarded to Remix, which then makes it available to React which then assembles the information into Semantic Markup.
 
-### Refine
+### [Refine](https://refine.dev/docs/)
 
 Manages UI State and is derived from Application State and user interaction.
 
-### React Router
+### [React Router](https://reactrouter.com/en/main)
 
 Manages Application State and is derived from Domain State and user interaction facilitated through UI State Mutation.
 
-### Redux Toolkit
+### [Redux Toolkit](https://redux-toolkit.js.org/)
 
 Manages Domain State and is derived from Persistent State and user interaction facilitated through Application State Mutation.
 
-### PouchDB + CouchDB
+### [PouchDB](https://pouchdb.com/) + [CouchDB](https://docs.couchdb.org/en/stable/index.html)
 
 Manages Persistent State and is derived from user interaction facilitated through Domain State Mutation
 
