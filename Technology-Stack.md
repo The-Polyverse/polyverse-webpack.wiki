@@ -1,6 +1,6 @@
 ## State Management
 
-State Management is completely Isomorphic in every deployment mode. By carefully synchronising Persistent State between PouchDB and CouchDB instances and configuring Redux to manage strategic State Snapshot caching, Domain Entity caching and Event persistence through PouchDB. Redux then presents its Store as the Source of Truth of Domain State as well as Slices, Selectors and Queries for the application to derive its state from. Application State is managed by React Router through the abstraction of Routes which supply loaders and actions to query for and mutate Domain State and are the sole point of interaction between Redux and the Application layer. The Application State obtained from the loader and the invocation of Application State mutation using actions are forwarded to Remix, which then makes it available to React which then assembles the information into Semantic Markup.
+State Management is completely Isomorphic in every deployment mode. By carefully synchronising Persistent State between PouchDB and CouchDB instances and configuring Redux to manage strategic State Snapshot caching, Domain Entity caching and Event persistence through PouchDB. Redux then presents its Store as the Source of Truth of Domain State as well as Slices, Selectors and Queries for the application to derive its state from. Application State is managed by React Router through the abstraction of Routes which supply loaders and actions to query for and mutate Domain State and are the sole point of interaction between Redux and the Application layer. The Application State obtained from the loader and the invocation of Application State mutation using actions are forwarded to Refine, which then makes it available to React which then assembles the information into Semantic Markup.
 
 ### [React](https://react.dev/)
 
@@ -8,25 +8,27 @@ Manages UX State and is derived from UI State and user interaction. It supplies 
 
 ### [Refine](https://refine.dev/docs/)
 
-Manages UI State and is derived from Application State and user interaction facilitated through UX State Mutation. It supplies a bridge between the obtained Domain State and feeding it to a React composed View.
+Manages UI State and is derived from Application State and user interaction facilitated through UX State Mutation. It supplies a bridge between the obtained Application State and feeding it to a React composed View.
 
 ### [React Router](https://reactrouter.com/en/main)
 
-Manages Application State and is derived from Domain State and user interaction facilitated through UI State Mutation.
+Manages Application State and is derived from Domain State and user interaction facilitated through UI State Mutation. It supplies a bridge between the obtained Domain State and feeding it to Application Routes.
 
 ### [Redux Toolkit](https://redux-toolkit.js.org/)
 
-Manages Domain State and is derived from Persistent State and user interaction facilitated through Application State Mutation.
+Manages Domain State and is derived from Persistent State and user interaction facilitated through Application State Mutation. It supplies a bridge between the obtained Persistent State and feeding it to the Store.
 
 ### [PouchDB](https://pouchdb.com/) + [CouchDB](https://docs.couchdb.org/en/stable/index.html)
 
-Manages Persistent State and is derived from user interaction facilitated through Domain State Mutation
+Manages Persistent State and is derived from user interaction facilitated through Domain State Mutation. It supplies the bridge of obtaining Domain State and Persisting it as well as the interface to conditionally sync & replicate data across http.
 
+### Hypertext Transfer Protocol utilising Representational State Transfer
 
+|State            |Presentation |UX   |UI    |Application |Domain       |Persistence        |REST           |HTTP   |
+|-----------------|-------------|-----|------|------------|-------------|-------------------|---------------|-------|
+|Client and Server|HTML, CSS, JS|React|Refine|React Router|Redux Toolkit|PouchDB and CouchDB|RESTful Objects|Express|
 
-|                 |UI    |Application |Domain       |Persistence       |
-|-----------------|------|------------|-------------|------------------|
-|Client and Server|Refine|React Router|Redux Toolkit|PouchDB or CouchDB|
+## 
 
 ## Deployment Mode
 
