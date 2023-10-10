@@ -24,9 +24,9 @@ Manages Persistent State and is derived from user interaction facilitated throug
 
 ### Hypertext Transfer Protocol utilising Representational State Transfer
 
-|State            |Presentation |UX   |UI    |Application |Domain       |Persistence        |REST           |HTTP   |
-|-----------------|-------------|-----|------|------------|-------------|-------------------|---------------|-------|
-|Client and Server|HTML, CSS, JS|React|Refine|React Router|Redux Toolkit|PouchDB and CouchDB|RESTful Objects|Express|
+|State            |Presentation |UX   |UI    |Application |Domain       |Persistence        |REST           |HTTP    |TCP    |
+|-----------------|-------------|-----|------|------------|-------------|-------------------|---------------|--------|-------|
+|Client and Server|HTML, CSS, JS|React|Refine|React Router|Redux Toolkit|PouchDB and CouchDB|RESTful Objects|JSON:API|Express|
 
 ## 
 
