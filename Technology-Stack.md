@@ -22,11 +22,13 @@ Manages Domain State and is derived from Persistent State and user interaction f
 
 Manages Persistent State and is derived from user interaction facilitated through Domain State Mutation. It supplies the bridge of obtaining Domain State and Persisting it as well as the interface to conditionally sync & replicate data across http.
 
-### Hypertext Transfer Protocol utilising Representational State Transfer
+### Representational State Transfer
+### Hypertext Transfer Protocol
+### Transmission Control Protocol
 
-|State            |Presentation |UX   |UI    |Application |Domain       |Persistence        |REST           |HTTP    |TCP    |
-|-----------------|-------------|-----|------|------------|-------------|-------------------|---------------|--------|-------|
-|Encoding         |HTML, CSS, JS|React|Refine|React Router|Redux Toolkit|PouchDB and CouchDB|RESTful Objects|JSON:API|Express|
+|State            |Presentation |UX   |UI    |Application |Domain                   |Persistence        |REST           |HTTP    |TCP    |
+|-----------------|-------------|-----|------|------------|-------------------------|-------------------|---------------|--------|-------|
+|Management       |HTML, CSS, JS|React|Refine|React Router|Redux Toolkit, JSONSchema|PouchDB and CouchDB|RESTful Objects|JSON:API|Express|
 
 ## 
 
