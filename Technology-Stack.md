@@ -18,6 +18,8 @@ Manages Application State and is derived from Domain State and user interaction 
 
 Manages Domain State and is derived from Persistent State and user interaction facilitated through Application State Mutation. It supplies a bridge between the obtained Persistent State and feeding it to the Store.
 
+### [JSON Schema](https://json-schema.org/)
+
 ### [PouchDB](https://pouchdb.com/) + [CouchDB](https://docs.couchdb.org/en/stable/index.html)
 
 Manages Persistent State and is derived from user interaction facilitated through Domain State Mutation. It supplies the bridge of obtaining Domain State and Persisting it as well as the interface to conditionally sync & replicate data across http.
