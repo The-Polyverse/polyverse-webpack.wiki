@@ -22,9 +22,9 @@ Manages Domain State and is derived from Persistent State and user interaction f
 
 Manages Persistent State and is derived from user interaction facilitated through Domain State Mutation. It supplies the bridge of obtaining Domain State and Persisting it as well as the interface to conditionally sync & replicate data across http.
 
-### Representational State Transfer
-### Hypertext Transfer Protocol
-### Transmission Control Protocol
+### [RESTful Objects](https://restfulobjects.gitlab.io/restfulobjects-spec/spec/1.0/about.html)
+### [JSON:API](https://jsonapi.org/)
+### [Express](https://expressjs.com/)
 
 |State            |Presentation |UX   |UI    |Application |Domain                   |Persistence        |REST           |HTTP    |TCP    |
 |-----------------|-------------|-----|------|------------|-------------------------|-------------------|---------------|--------|-------|
