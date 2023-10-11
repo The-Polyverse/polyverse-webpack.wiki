@@ -4,8 +4,6 @@ State Management is completely Isomorphic in every deployment mode by carefully 
 
 ### [HTML, CSS](https://developer.mozilla.org/en-US/)
 
-### [React Grid Layout](https://github.com/react-grid-layout/react-grid-layout)
-
 ### [React](https://react.dev/)
 
 Manages UX State and is derived from UI State and user interaction. It supplies a bridge between the obtained UI State and composing it into Semantic Markup and User Interaction.
@@ -36,7 +34,9 @@ Manages Persistent State and is derived from user interaction facilitated throug
 |-----------------|-------------|-----|------|------------|-------------------------|-------------------|---------------|--------|-------|
 |Management       |HTML, CSS, JS|React|Refine|React Router|Redux Toolkit, JSONSchema|PouchDB and CouchDB|RESTful Objects|JSON:API|Express|
 
-## 
+## View
+
+### [React Grid Layout](https://github.com/react-grid-layout/react-grid-layout)
 
 ## Deployment Mode
 
