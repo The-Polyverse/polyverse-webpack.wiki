@@ -3,29 +3,29 @@
 # Query
 ```mermaid
 sequenceDiagram
-    participant User
+    participant Client
     participant ReactRouter as React Router
     participant ResourceAPI as Resource API
     participant Redux
 
-    User->>ReactRouter: loader
+    Client->>ReactRouter: loader
     ReactRouter->>ReactRouter: loader
     ReactRouter->>ResourceAPI: Retrieve resource
     ResourceAPI->>Redux: Query store
     Redux-->>ResourceAPI: Return data
     ResourceAPI-->>ReactRouter: Return RESTful Objects representation
-    ReactRouter-->>User: Return JSON:API representation
+    ReactRouter-->>Client: Return JSON:API or RESTful Objects representation
 ```
 
 # Mutation
 ```mermaid
 sequenceDiagram
-    participant User
+    participant Client
     participant ReactRouter as React Router
     participant ResourceAPI as Resource API
     participant Redux
 
-    User->>ReactRouter: action
+    Client->>ReactRouter: action
     ReactRouter->>ReactRouter: loader
     ReactRouter->>ResourceAPI: Retrieve resource
     ResourceAPI->>Redux: Query store
@@ -35,7 +35,7 @@ sequenceDiagram
     ResourceAPI->>Redux: Dispatch action
     Redux-->>ResourceAPI: Return result data
     ResourceAPI-->>ReactRouter: Return RESTful Objects representation
-    ReactRouter-->>User: Return JSON:API representation
+    ReactRouter-->>Client: Return JSON:API or RESTful Objects representation
 ```
 
 **1. Core Components**:
