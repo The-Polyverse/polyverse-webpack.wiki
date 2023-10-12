@@ -50,7 +50,39 @@ sequenceDiagram
 
 **2. Seamless Local and Remote Data Handling**:
 - **Local Access via RTK Query**: RTK Query initiates CRUD operations on a PouchDB instance to manage and access the data efficiently. Once fetched, the data is funnelled into the `EntityAdapter`, which handles local caching. This process transforms the remotely fetched data into locally cached data, making it readily accessible to Selectors in subsequent queries.
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant RTKQuery as RTK Query
+    participant PouchDB
+    participant EntityAdapter
+
+    User->>RTKQuery: Initiate CRUD operation
+    RTKQuery->>PouchDB: Execute operation
+    PouchDB-->>RTKQuery: Return data/result
+    RTKQuery->>EntityAdapter: Funnel data for caching
+    EntityAdapter-->>RTKQuery: Confirm cache update
+    RTKQuery-->>User: Provide data/response
+
 - **Remote Fetch via RTK Query**: RTK Query initiates RESTful requests using JSON:API on remote sources. These sources could include servers implementing RESTful Objects, JSON:API endpoints, or other application instances. Once fetched, the data is funnelled into the `EntityAdapter`, which handles local caching. This process transforms the remotely fetched data into locally cached data, making it readily accessible to Selectors in subsequent queries.
+
+
+**2. Remote Fetch via RTK Query:**
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant RTKQuery as RTK Query
+    participant RemoteSource as Remote Source (RESTful Objects/JSON:API/etc.)
+    participant EntityAdapter
+
+    User->>RTKQuery: Initiate data fetch
+    RTKQuery->>RemoteSource: Execute RESTful request
+    RemoteSource-->>RTKQuery: Return data/result
+    RTKQuery->>EntityAdapter: Funnel data for caching
+    EntityAdapter-->>RTKQuery: Confirm cache update
+    RTKQuery-->>User: Provide data/response
 
 **3. RESTful Objects Integration**:
 - **Object Behavior and Representation**: Beyond just data, RESTful Objects encapsulate behaviours, allowing actions, properties, and services to be exposed as RESTful resources.
