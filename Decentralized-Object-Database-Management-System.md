@@ -1,7 +1,6 @@
 ### **Architectural Overview**
 
 ```mermaid
-sequenceDiagram
     participant User
     participant ReactRouter as React Router
     participant action
