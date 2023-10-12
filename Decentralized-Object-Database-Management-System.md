@@ -41,7 +41,7 @@ sequenceDiagram
 **1. Core Components**:
 - **React Frontend**: Drives the user interface, rendering components based on resource representations.
 - **JSON:API Backend**: Standardises data communication and representation between instances across HTTP.
-- **Refine `Frontend API`s**: Application crosscutting concerns such as authentication, authorisation, auditing, notifications, subscriptions, and data-sourcing.
+- **Refine `Frontend & Backend API`s**: Application crosscutting concerns such as authentication, authorisation, auditing, notifications, subscriptions, and data-sourcing.
 - **React Router `Backend API`s**: Routing features that facilitate data management with routes, implemented as a RESTful Objects client.
 - **RESTful Objects**: A layer that exposes object models as a RESTful API, including both data (properties & collections) and behaviors
 - **Resource**: A central utility for interacting with RESTful Object resources as a client. (Needs Development! -- DOES NOT EXIT)
