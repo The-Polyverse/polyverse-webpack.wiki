@@ -1,5 +1,26 @@
 ### **Architectural Overview**
 
+# Query
+```mermaid
+sequenceDiagram
+    participant User
+    participant ReactRouter as React Router
+    participant ResourceAPI as Resource API
+    participant ReduxSelector as Redux Selector
+    participant Redux
+
+    User->>ReactRouter: loader
+    ReactRouter->>ReactRouter: loader
+    ReactRouter->>ResourceAPI: Retrieve resource
+    ResourceAPI->>ReduxSelector: Query store
+    ReduxSelector->>Redux: Get data
+    Redux-->>ReduxSelector: Get data
+    ReduxSelector-->>ResourceAPI: Return data
+    ResourceAPI-->>ReactRouter: Return RESTful Objects representation
+    ReactRouter-->>User: Return JSON:API representation
+```
+
+# Mutation
 ```mermaid
 sequenceDiagram
     participant User
