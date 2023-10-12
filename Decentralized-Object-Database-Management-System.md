@@ -2,7 +2,7 @@
 
 **1. Core Components**:
 - **React**: Drives the user interface, rendering components based on resource representations.
-- **React Router v6's `loader` and `action` Backend APIs**: A routing feature that manages data management for routes, acting as a RESTful Objects client.
+- **React Router's `loader` and `action` Backend APIs**: A routing feature that manages data management for routes, acting as a RESTful Objects client.
 - **Resource**: A central utility for interacting with RESTful Object resources as a client. (Needs Development! -- DOES NOT EXIT)
 - **Redux Toolkit**: Manages centralized application state, and handles data fetching and caching with a focus on asynchronous operations.
 - **PouchDB**: Local storage database ensuring offline capabilities, data persistence, and synchronization with remote databases.
