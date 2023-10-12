@@ -1,5 +1,27 @@
 ### **Architectural Overview**
 
+```mermaid
+sequenceDiagram
+    participant User
+    participant ReactRouter as React Router
+    participant action
+    participant loader
+    participant ResourceAPI as Resource API
+    participant ReduxSelector as Redux Selector
+    participant Redux
+
+    User->>ReactRouter: Initiate fetch
+    ReactRouter->>action: Trigger
+    action->>loader: Process fetch request
+    loader->>ResourceAPI: Retrieve resource
+    ResourceAPI->>ReduxSelector: Behind the scenes
+    ReduxSelector->>ResourceAPI: Return data
+    ResourceAPI-->>loader: Return RESTful Objects representation
+    loader-->>action: Provide representation
+    action->>ResourceAPI: Execute action
+    ResourceAPI->>Redux: Dispatch action
+
+
 **1. Core Components**:
 - **React**: Drives the user interface, rendering components based on resource representations.
 - **Refine Frontend APIs**: Application crosscutting concerns such as authentication, authorization, auditing, notifications, subscriptions, as well as Backend API binding from within the user interface through the `fetcher` API from React Router.
