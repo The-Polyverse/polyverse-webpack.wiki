@@ -4,22 +4,25 @@
 sequenceDiagram
     participant User
     participant ReactRouter as React Router
-    participant action
-    participant loader
     participant ResourceAPI as Resource API
     participant ReduxSelector as Redux Selector
     participant Redux
 
-    User->>ReactRouter: Initiate fetch
-    ReactRouter->>action: Trigger
-    action->>loader: Process fetch request
-    loader->>ResourceAPI: Retrieve resource
-    ResourceAPI->>ReduxSelector: Behind the scenes
-    ReduxSelector->>ResourceAPI: Return data
-    ResourceAPI-->>loader: Return RESTful Objects representation
-    loader-->>action: Provide representation
-    action->>ResourceAPI: Execute action
+    User->>ReactRouter: action
+    ReactRouter->>ReactRouter: loader
+    ReactRouter->>ResourceAPI: Retrieve resource
+    ResourceAPI->>ReduxSelector: Query store
+    ReduxSelector->>Redux: Get data
+    Redux-->>ReduxSelector: Get data
+    ReduxSelector-->>ResourceAPI: Return data
+    ResourceAPI-->>ReactRouter: Return RESTful Objects representation
+    ReactRouter->>ResourceAPI: Execute action
     ResourceAPI->>Redux: Dispatch action
+    Redux->>ReduxSelector: Get result data
+    ReduxSelector-->>Redux: Return result data
+    Redux-->>ResourceAPI: Return result data
+    ResourceAPI-->>ReactRouter: Return RESTful Objects representation
+    ReactRouter-->>User: Return JSON:API representation
 ```
 
 **1. Core Components**:
