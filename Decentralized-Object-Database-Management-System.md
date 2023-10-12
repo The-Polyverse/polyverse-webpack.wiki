@@ -1,6 +1,7 @@
 ### **Architectural Overview**
 
 ```mermaid
+sequenceDiagram
     participant User
     participant ReactRouter as React Router
     participant action
@@ -19,7 +20,7 @@
     loader-->>action: Provide representation
     action->>ResourceAPI: Execute action
     ResourceAPI->>Redux: Dispatch action
-
+```
 
 **1. Core Components**:
 - **React**: Drives the user interface, rendering components based on resource representations.
