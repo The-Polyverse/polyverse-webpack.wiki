@@ -68,9 +68,6 @@ sequenceDiagram
 
 - **Remote Fetch via RTK Query**: RTK Query initiates RESTful requests using JSON:API on remote sources. These sources could include servers implementing RESTful Objects, JSON:API endpoints, or other application instances. Once fetched, the data is funnelled into the `EntityAdapter`, which handles local caching. This process transforms the remotely fetched data into locally cached data, making it readily accessible to Selectors in subsequent queries.
 
-
-**2. Remote Fetch via RTK Query:**
-
 ```mermaid
 sequenceDiagram
     participant User
@@ -87,7 +84,7 @@ sequenceDiagram
 ```
 
 **3. RESTful Objects Integration**:
-- **Object Behavior and Representation**: Beyond just data, RESTful Objects encapsulate behaviours, allowing actions, properties, and services to be exposed as RESTful resources.
+- **Object Behaviour and Representation**: Beyond just data, RESTful Objects encapsulate behaviours, allowing actions, properties, and services to be exposed as RESTful resources.
 - **Dynamic UI Construction**: The UI can dynamically adjust based on the RESTful Objects representation, generating forms, links, or interactive elements corresponding to the object's properties and actions.
 
 **4. Resource API with React Router and Redux Integration**:
