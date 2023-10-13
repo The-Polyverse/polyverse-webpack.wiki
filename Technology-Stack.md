@@ -20,6 +20,10 @@ Manages Application State and is derived from Domain State and user interaction 
 
 Manages Domain State and is derived from Persistent State and user interaction facilitated through Application State Mutation. It supplies a bridge between the obtained Persistent State and feeding it to the Store.
 
+### [Rules Engine](https://github.com/akmjenkins/json-schema-rules-engine)
+
+Responsible for transforming data into executable code that affects the state of the system.
+
 ### [JSON Schema](https://json-schema.org/)
 
 ### [PouchDB](https://pouchdb.com/) + [CouchDB](https://docs.couchdb.org/en/stable/index.html)
