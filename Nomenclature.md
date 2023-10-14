@@ -1,1 +1,1 @@
-Frontend, Backend, Client, Service Worker, Server
+Frontend, Backend, Client, Service Worker, Server, API, Database, Dashboard, Agent, Lobby, Conversation, Message
