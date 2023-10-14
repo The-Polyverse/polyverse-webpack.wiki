@@ -1,1 +1,1 @@
-Frontend, Backend, Client, Server
+Frontend, Backend, Client, Service Worker, Server
