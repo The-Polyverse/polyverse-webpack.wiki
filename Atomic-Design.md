@@ -1,9 +1,6 @@
 `Atoms, molecules, organisms, templates, and pages`
 
 ---
-
-# Dynamic Atomic Design Framework Wiki
-
 ## Introduction
 
 Drawing from Atomic Design principles and programming concepts, this framework integrates modularity, data-driven designs, and recursion to craft adaptable UIs with great flexibility.
