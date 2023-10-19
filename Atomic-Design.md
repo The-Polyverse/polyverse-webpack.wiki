@@ -1,40 +1,85 @@
 `Atoms, molecules, organisms, templates, and pages`
 
-## Atomic Configuration Framework
+---
 
-### Overview
+# Dynamic Atomic Design Framework Wiki
 
-The Atomic Configuration Framework provides a structured approach to frontend development, where components are built and assembled in a hierarchical manner. Inspired by Atomic Design, this framework offers a modular system that emphasizes reusability, consistency, and maintainability.
+## Introduction
 
-### Component Hierarchy
+Drawing from Atomic Design principles and programming concepts, this framework integrates modularity, data-driven designs, and recursion to craft adaptable UIs with great flexibility.
 
-1. **Atoms**: 
-   - The foundational building blocks of the system.
-   - Only usable components by the upper layers.
-   - Function exclusively on properties (props).
+## Core Principles
 
-2. **Molecules**: 
-   - Collections of atoms given context and functionality.
-   - Provides state to the atom collections they comprise.
+1. **Modularity**: Every entity, from the most basic UI component to a full-blown page, is modular.
+2. **Data-Driven**: Our UI adapts and grows based on underlying data configurations.
+3. **Recursion**: Components can nest within one another, with the possibility of entire pages acting as components within others.
 
-3. **Organisms**: 
-   - Complex structures that can include atoms, molecules, or even other organisms.
-   - Functions as a recursive interface, capable of integrating components from all previous layers.
+## Architecture Breakdown
 
-4. **Templates**: 
-   - Structural components that lay out the design.
-   - Take organisms as properties (props).
-   
-5. **Pages**: 
-   - Final, instantiated UI representations.
-   - Result from populating templates with specific content.
+### 1. **Atoms (Fundamental Units)**
 
-### Key Features
+**Definition**: These are the indivisible building blocks of your UI.
 
-- **Reusability**: Components, especially atoms and molecules, are designed for reuse across the application.
+- **Components**: Elements like buttons, input fields, and icons.
   
-- **Modularity**: The clear distinction between each level ensures components are modular and interchangeable.
+- **Data Hooks**: Functions or hooks to fetch or provide data.
   
-- **Flexibility**: The hierarchical approach allows for easy replacement and testing of individual components.
+- **Styles**: Base styles for these atomic components.
 
-- **Maintainability**: Propagating changes through the system is efficient due to the structured layering.
+### 2. **Molecules (Component Groups)**
+
+**Definition**: UI groups formed by aggregating atomic components.
+
+- **Component Groups**: Reusable UI sections like form groups, card designs, and item lists.
+  
+- **State Management**: Local state introduction for interactive behavior.
+  
+- **Data Aggregation**: Hooks or functions to combine data.
+
+### 3. **Organisms (Complex UI Structures)**
+
+**Definition**: Rich UI structures built from atoms, molecules, and even other organisms.
+
+- **Composite Components**: Entities such as navigational setups, broad forms, or even modular page sections.
+  
+- **State & Data**: Comprehensive state management and associated data retrieval or referencing logic.
+  
+- **Configuration**: Internal logic to define the assembly of its constituent components.
+
+### 4. **Templates (Function Definitions for UI)**
+
+**Definition**: Blueprints that dictate how to position and combine organisms, molecules, and atoms on a page.
+
+- **Layout Components**: These define where and how UI elements are placed.
+  
+- **Dynamic Assembly**: Logic, analogous to function parameters, that dictates the integration of organisms based on provided configurations.
+  
+- **Style & Theme**: Guidelines ensuring a consistent look and feel across various templates.
+
+### 5. **Pages (Function Calls resulting in Organisms)**
+
+**Definition**: The user's final touchpoint, crafted by invoking a template (function definition) filled with specific organisms, molecules, and atoms.
+
+- **Final View**: The complete user interface, now also an organism itself.
+  
+- **State & Data Management**: Centralized state and data-fetching for this full organism.
+  
+- **Recursion**: The ability to embed entire pages (organisms) within others.
+  
+- **Configuration**: Specifications detailing how this organism is composed.
+
+## Additional Framework Aspects
+
+- **Value Provider**: A centralized hub delivering components, data, and configurations using identifiers.
+  
+- **Assembler Function**: A mechanism that recursively interprets configurations to construct UI components.
+
+- **Error Handling**: Strategies to gracefully manage anomalies related to missing components, data, or configurations.
+
+- **Optimizations**: Approaches like caching and memoization to enhance performance.
+
+- **Documentation & Conventions**: Codified guidelines and best practices to foster consistent and maintainable coding.
+
+## Conclusion
+
+The Dynamic Atomic Design Framework integrates atomic design and familiar programming concepts to enable the crafting of highly modular and adaptable UIs. By consistently applying these principles and methods, we assure efficient development, maintainability, and intuitive designs.
