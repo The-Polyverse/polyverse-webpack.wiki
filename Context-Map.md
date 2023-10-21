@@ -1,5 +1,5 @@
 ```mermaid
-graph TD
+  graph TD
     AIM[Authentication and Identity Management (AIM)]
     LC[Lobby and Conversations (LC)]
     FSS[Feedback and Scoring System (FSS)]
@@ -28,6 +28,7 @@ graph TD
       LC -.->|Coherence Score, Conversation Ranking, Message Score| FSS
       LC -.->|Filtered Message Feed, Noise Level, Coherence Threshold| NMF
     end
+  end
 ```
 
 Of course, let's dive into it.
