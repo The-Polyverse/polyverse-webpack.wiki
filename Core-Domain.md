@@ -1,4 +1,4 @@
-#The Dashboard
+# The Dashboard
 
 **Description**:
 The Dashboard aims to serve as an overlaying operating system, not in the traditional sense of software OS, but as a reflection and representation of an organic community. It bridges the gap between technology and organic human communication. The primary purpose is to facilitate and mirror the organic mental maturation process of the community it represents.
