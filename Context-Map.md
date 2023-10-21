@@ -31,10 +31,6 @@ graph TD
     end
 ```
 
-Of course, let's dive into it.
-
-A context map describes how bounded contexts relate to one another, including how they communicate and share information. Let's construct a context map based on the bounded contexts and the information you've provided:
-
 ### Bounded Contexts:
 1. Authentication and Identity Management (AIM)
 2. Lobby and Conversations (LC)
