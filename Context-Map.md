@@ -1,34 +1,34 @@
 ```mermaid
-  graph TD
+graph TD
     AIM[Authentication and Identity Management (AIM)]
     LC[Lobby and Conversations (LC)]
     FSS[Feedback and Scoring System (FSS)]
     NMF[Noise Management and Filters (NMF)]
 
     subgraph "Shared Kernels"
-      AIM -->|Agent Profile| LC
+        AIM -->|Agent Profile| LC
     end
 
     subgraph "Customer/Supplier Relationships"
-      LC -->|Authentication and Identity| AIM
-      LC -->|Coherence Score System| FSS
+        LC -->|Authentication and Identity| AIM
+        LC -->|Coherence Score System| FSS
     end
 
     subgraph "Anticorruption Layers"
-      LC -->|Scoring Outputs Adapter| FSS
+        LC -->|Scoring Outputs Adapter| FSS
     end
 
     subgraph "Open-Host Services"
-      AIM -->|Identity Validation| LC
-      LC -->|General Feed| LC
+        AIM -->|Identity Validation| LC
+        LC -->|General Feed| LC
     end
 
     subgraph "Published Languages"
-      AIM -.->|Authenticated Agent, Dashboard Identity, Active/Inactive Status| LC
-      LC -.->|Coherence Score, Conversation Ranking, Message Score| FSS
-      LC -.->|Filtered Message Feed, Noise Level, Coherence Threshold| NMF
+        AIM -.->|Authenticated Agent, Dashboard Identity, Active/Inactive Status| LC
+        LC -.->|Coherence Score, Conversation Ranking, Message Score| FSS
+        LC -.->|Filtered Message Feed, Noise Level, Coherence Threshold| NMF
     end
-  end
+end
 ```
 
 Of course, let's dive into it.
