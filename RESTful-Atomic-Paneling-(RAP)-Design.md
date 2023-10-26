@@ -45,3 +45,17 @@
 4. **Templates as Testing Isolation Layers**: Templates in both designs can be utilized as points of isolation for testing. In Atomic Design, Templates can be tested to check the correct assembly of Organisms. In RAP design, the transition of these Templates into Panels can also be scrutinized. This dual capability allows Templates to act both as a structural component within Atomic Design and as a transitional or transformative element in RAP design.
 
 5. **Flexibility and Interchangeability**: The beauty of this hybrid approach is that while RAP design can encompass and process components from Atomic Design into a more uniform panel structure, Atomic Design components can still exist and function independently outside the RAP context. This flexibility enables different methodologies to be applied in different scenarios, based on the needs and constraints of the project.
+
+---
+
+1. **App State as a Driver**: The state of the application, which can include a variety of information such as user preferences, current user actions, navigation state (like the URI), and more, serves as a key driver in determining how Panes are composed and presented. For example, different URIs might dictate different Pane compositions in a single-page application (SPA).
+
+2. **Domain Logic Shapes the UI**: Domain logic, which refers to the business rules and data logic specific to the problem domain the application is addressing, influences what needs to be displayed and how. This logic dictates the necessary data and interactions required in different parts of the app, thus influencing Pane composition indirectly.
+
+3. **Pane Composition Reflects State**: Panes, as higher-level UI constructs, are composed based on the current state and domain logic. This means that the selection, organization, and behavior of Panels (and, by extension, Atoms, Molecules, and Organisms within them) in a Pane are reflective of the app's state at any given moment. 
+
+4. **Dynamic and Responsive UI**: In a dynamic application, the UI must adapt to changing states and requirements. Panes, being the more composite structures in your design, are responsible for adapting their composition dynamically in response to changes in the app state. For instance, navigating to a different URI could trigger a change in the Pane layout or content, reflecting the new context.
+
+5. **State-Driven Design**: In modern front-end frameworks, especially those that embrace reactive programming paradigms (like React, Vue, or Angular), the concept of state-driven design is fundamental. The UI (including its Panes) is a reflection of the application's state at any given moment. When the state changes (due to user actions, background processes, etc.), the UI re-renders to reflect these changes. This pattern fits neatly with your RAP design, where the state determines how atomic components are composed into Panels and then aggregated into Panes.
+
+6. **Abstraction and Encapsulation**: Even though Pane composition is state-driven, the underlying complexities of state management and domain logic are typically encapsulated away from the Panes themselves. This encapsulation ensures that each component within your design (from Atoms to Panes) can focus on its specific role, whether that's displaying data, handling user inputs, or structuring the layout, while the state management logic governs the overall orchestration of these components.
