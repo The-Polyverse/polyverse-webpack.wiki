@@ -38,6 +38,5 @@ Manages Persistent State and is derived from user interaction facilitated throug
 |-----------------|-------------|-----|------|------------|-------------------------|-------------------|---------------|--------|-------|
 |Management       |HTML, CSS, JS|React|Refine|React Router|Redux Toolkit, JSONSchema|PouchDB and CouchDB|RESTful Objects|JSON:API|Express|
 
-## View
 
-### [React Grid Layout](https://github.com/react-grid-layout/react-grid-layout)
+
