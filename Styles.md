@@ -73,21 +73,31 @@ const buttonClassMapping = {
   // other mappings...
 };
 
-function mapTokenPropsToClasses(tokens, classMapping) {
-  return Object.keys(tokens)
-    .map(token => classMapping[token])
-    .filter(Boolean)
-    .join(' ');
+function extractClassesAndProps(tokens, classMapping) {
+  let classes = [];
+  let otherProps = {};
+
+  Object.entries(tokens).forEach(([key, value]) => {
+    if (classMapping[key]) {
+      classes.push(classMapping[key]);
+    } else {
+      otherProps[key] = value;
+    }
+  });
+
+  return { classes: classes.join(' '), props: otherProps };
 }
 
-const Button = forwardRef(({ children, element = 'button', ...tokens }, ref) => {
-  const classes = `btn ${mapTokenPropsToClasses(tokens, buttonClassMapping)}`;
-  return createElement(element, { className: classes, ref }, children);
+const Button = forwardRef(({ children, element = 'button', ...props }, ref) => {
+  const { classes, props: otherProps } = extractClassesAndProps(props, buttonClassMapping);
+  const combinedClasses = `btn ${classes}`;
+
+  return createElement(element, { ...otherProps, className: combinedClasses, ref }, children);
 });
 
 // Usage
-<Button primary large>Click Me</Button>
-<Button primary element="a" href="#">Link Button</Button>
+<Button primary large onClick={() => console.log('Clicked')}>Click Me</Button>
+<Button primary large element="a" href="#">Link Button</Button>
 ```
 
 ### Steps Forward
