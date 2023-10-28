@@ -88,16 +88,31 @@ function extractClassesAndProps(tokens, classMapping) {
   return { classes: classes.join(' '), props: otherProps };
 }
 
-const Button = forwardRef(({ children, element = 'button', ...props }, ref) => {
+import React, { forwardRef, createElement } from 'react';
+
+const Button = forwardRef(({ children, element: Element = 'button', ...props }, ref) => {
   const { classes, props: otherProps } = extractClassesAndProps(props, buttonClassMapping);
   const combinedClasses = `btn ${classes}`;
 
-  return createElement(element, { ...otherProps, className: combinedClasses, ref }, children);
+  // Check if 'Element' is a string or a component
+  const isComponent = typeof Element !== 'string';
+
+  // Props for string elements and custom components might differ
+  const elementProps = isComponent ? otherProps : { ...otherProps, className: combinedClasses, ref };
+
+  return isComponent ? (
+    <Element {...elementProps} className={combinedClasses}>
+      {children}
+    </Element>
+  ) : (
+    createElement(Element, { ...elementProps, ref }, children)
+  );
 });
 
 // Usage
 <Button primary large onClick={() => console.log('Clicked')}>Click Me</Button>
 <Button primary large element="a" href="#">Link Button</Button>
+<Button element={Link} to="/path">Custom Link Button</Button>
 ```
 
 ### Steps Forward
